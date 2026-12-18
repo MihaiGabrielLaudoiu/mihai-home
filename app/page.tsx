@@ -139,7 +139,7 @@ export default async function Home() {
           <div className="flex items-center justify-between flex-wrap gap-3">
             <div className="flex items-center gap-3">
               <h1 className="text-2xl font-bold tracking-tight text-tn-text-primary">
-                mihaiserver
+                homelab
               </h1>
               {metrics && (
                 <span className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-xs font-medium bg-tn-bg-card border border-tn-border">
@@ -171,7 +171,7 @@ export default async function Home() {
         <div className="max-w-7xl mx-auto text-center text-xs text-tn-text-secondary">
           {metrics
             ? `${metrics.ncpu} vCPU · ${metrics.mem_used_gb.toFixed(1)}/${metrics.mem_total_gb.toFixed(1)} GB RAM · load ${metrics.load_avg_1m} · ${metrics.containers_running} servicios activos`
-            : "mihaiserver homelab dashboard"}
+            : "homelab dashboard"}
         </div>
       </footer>
     </div>

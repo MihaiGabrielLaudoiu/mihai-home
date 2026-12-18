@@ -13,8 +13,8 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "mihaiserver | Homelab",
-  description: "Dashboard de servicios del homelab mihaiserver",
+  title: "homelab | Homelab",
+  description: "Dashboard de servicios del homelab",
 };
 
 export default function RootLayout({

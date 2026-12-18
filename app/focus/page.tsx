@@ -9,7 +9,7 @@ import {
   type Status,
 } from "@/lib/focus";
 
-export const metadata = { title: "Focus — mihaiserver" };
+export const metadata = { title: "Focus — homelab" };
 
 const statusStyle: Record<Status, { dot: string; text: string; label: string }> = {
   done: { dot: "bg-tn-accent-green", text: "text-tn-accent-green", label: "hecho" },
@@ -41,7 +41,7 @@ export default function FocusPage() {
               href="/"
               className="text-tn-text-secondary hover:text-tn-text-primary text-sm"
             >
-              ← mihaiserver
+              ← homelab
             </Link>
             <h1 className="text-2xl font-bold tracking-tight text-tn-text-primary">
               🎯 Focus
