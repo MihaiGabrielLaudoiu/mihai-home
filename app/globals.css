@@ -1,0 +1,33 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+
+  /* Tokyo Night Dark */
+  --color-tn-bg-primary: #1a1b26;
+  --color-tn-bg-secondary: #1f2335;
+  --color-tn-bg-card: #24283b;
+  --color-tn-border: #292e42;
+  --color-tn-text-primary: #c0caf5;
+  --color-tn-text-secondary: #565f89;
+  --color-tn-accent-blue: #7aa2f7;
+  --color-tn-accent-green: #9ece6a;
+  --color-tn-accent-red: #f7768e;
+  --color-tn-accent-yellow: #e0af68;
+}
+
+@keyframes status-pulse {
+  0%, 100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.35;
+    transform: scale(1.45);
+  }
+}
+
+.status-pulse {
+  animation: status-pulse 1.8s ease-in-out infinite;
+}
