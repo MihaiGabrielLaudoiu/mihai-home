@@ -9,26 +9,26 @@ export interface Service {
 
 export const services: Service[] = [
   // Sistema
-  { name: 'Homepage', description: 'Dashboard principal del homelab', url: 'http://192.168.0.250:3080', group: 'Sistema', container: 'homepage', icon: '🏠' },
-  { name: 'Uptime Kuma', description: 'Monitor de estado y alertas de servicios', url: 'http://192.168.0.250:3131', group: 'Sistema', container: 'uptime-kuma', icon: '📊' },
-  { name: 'Duplicati', description: 'Copias de seguridad automatizadas', url: 'http://192.168.0.250:8200', group: 'Sistema', container: 'duplicati', icon: '💾' },
+  { name: 'Homepage', description: 'Dashboard principal del homelab', url: 'http://192.0.2.10:3080', group: 'Sistema', container: 'homepage', icon: '🏠' },
+  { name: 'Uptime Kuma', description: 'Monitor de estado y alertas de servicios', url: 'http://192.0.2.10:3131', group: 'Sistema', container: 'uptime-kuma', icon: '📊' },
+  { name: 'Duplicati', description: 'Copias de seguridad automatizadas', url: 'http://192.0.2.10:8200', group: 'Sistema', container: 'duplicati', icon: '💾' },
   { name: 'Watchtower', description: 'Auto-actualización de imágenes Docker', url: '', group: 'Sistema', container: 'watchtower', icon: '🔄' },
 
   // IA & Apps
-  { name: 'Marcus (Hermes)', description: 'Asistente IA personal — gateway Telegram @Kaiman13bot', url: 'http://192.168.0.250:8642', group: 'IA & Apps', container: 'hermes', icon: '🤖' },
-  { name: 'KaimanCorp', description: 'Web app corporativa', url: 'http://192.168.0.250:3000', group: 'IA & Apps', container: 'kaimancorp', icon: '🌐' },
-  { name: 'WhatsApp (Baileys)', description: 'Panel de vinculación WhatsApp / MCP', url: 'http://192.168.0.250:8002', group: 'IA & Apps', container: 'openwa-server', icon: '💬' },
+  { name: 'Marcus (Hermes)', description: 'Asistente IA personal — gateway Telegram @Kaiman13bot', url: 'http://192.0.2.10:8642', group: 'IA & Apps', container: 'hermes', icon: '🤖' },
+  { name: 'KaimanCorp', description: 'Web app corporativa', url: 'http://192.0.2.10:3000', group: 'IA & Apps', container: 'kaimancorp', icon: '🌐' },
+  { name: 'WhatsApp (Baileys)', description: 'Panel de vinculación WhatsApp / MCP', url: 'http://192.0.2.10:8002', group: 'IA & Apps', container: 'openwa-server', icon: '💬' },
 
   // Cloud & Web
-  { name: 'Nextcloud', description: 'Nube personal — archivos, calendario, contactos', url: 'http://192.168.0.250:7575', group: 'Cloud & Web', container: 'nextcloud', icon: '☁️' },
-  { name: 'AdGuard Home', description: 'DNS y bloqueo de anuncios en red local', url: 'http://192.168.0.250:8585', group: 'Cloud & Web', container: 'adguard', icon: '🛡️' },
+  { name: 'Nextcloud', description: 'Nube personal — archivos, calendario, contactos', url: 'http://192.0.2.10:7575', group: 'Cloud & Web', container: 'nextcloud', icon: '☁️' },
+  { name: 'AdGuard Home', description: 'DNS y bloqueo de anuncios en red local', url: 'http://192.0.2.10:8585', group: 'Cloud & Web', container: 'adguard', icon: '🛡️' },
 
   // Media & Libros
-  { name: 'Komga', description: 'Biblioteca de cómics, manga y ebooks', url: 'http://192.168.0.250:25600', group: 'Media & Libros', container: 'komga-proxy', icon: '📚' },
-  { name: 'Readarr', description: 'Automatización de descarga de libros', url: 'http://192.168.0.250:8787', group: 'Media & Libros', container: 'readarr', icon: '📖' },
-  { name: 'Prowlarr', description: 'Gestión centralizada de indexers', url: 'http://192.168.0.250:9696', group: 'Media & Libros', container: 'prowlarr', icon: '🔍' },
-  { name: 'qBittorrent', description: 'Cliente de torrents', url: 'http://192.168.0.250:8085', group: 'Media & Libros', container: 'qbittorrent', icon: '⬇️' },
-  { name: 'Komf', description: 'Enriquecimiento de metadatos de libros', url: 'http://192.168.0.250:8086', group: 'Media & Libros', container: 'komf', icon: '🏷️' },
+  { name: 'Komga', description: 'Biblioteca de cómics, manga y ebooks', url: 'http://192.0.2.10:25600', group: 'Media & Libros', container: 'komga-proxy', icon: '📚' },
+  { name: 'Readarr', description: 'Automatización de descarga de libros', url: 'http://192.0.2.10:8787', group: 'Media & Libros', container: 'readarr', icon: '📖' },
+  { name: 'Prowlarr', description: 'Gestión centralizada de indexers', url: 'http://192.0.2.10:9696', group: 'Media & Libros', container: 'prowlarr', icon: '🔍' },
+  { name: 'qBittorrent', description: 'Cliente de torrents', url: 'http://192.0.2.10:8085', group: 'Media & Libros', container: 'qbittorrent', icon: '⬇️' },
+  { name: 'Komf', description: 'Enriquecimiento de metadatos de libros', url: 'http://192.0.2.10:8086', group: 'Media & Libros', container: 'komf', icon: '🏷️' },
   { name: 'FlareSolverr', description: 'Bypass de Cloudflare para indexers', url: '', group: 'Media & Libros', container: 'flaresolverr', icon: '🔥' },
 
   // Red & VPN

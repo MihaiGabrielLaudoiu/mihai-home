@@ -156,12 +156,6 @@ npm run dev
 
 ## 🖼 Screenshots (real, from production server)
 
-| Dashboard — System metrics & Services |
-|:-------------------------------------:|
-| ![Dashboard](docs/screenshots/mihai-home-dashboard.png) |
-
-> Captured at 1440×900 from the live server (port 3080). See `docs/screenshots/` for full-size PNG.
-
 ---
 
 ## 🐳 Deployment
@@ -293,7 +287,7 @@ Mihai Gabriel Laudoiu — mihai@laudoiu.com
 ## 📅 Origin
 
 - **Started:** June 2026
-- **Server:** 192.168.0.250 (home lab)
+- **Server:** 192.0.2.10 (home lab)
 - **Status:** Running in production (port 3080, 50+ containers monitored)
 
 ---

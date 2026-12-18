@@ -156,12 +156,6 @@ npm run dev
 
 ## 🖼 Capturas (reales, desde servidor en producción)
 
-| Dashboard — Métricas sistema y Servicios |
-|:---------------------------------------:|
-| ![Dashboard](docs/screenshots/mihai-home-dashboard.png) |
-
-> Capturada a 1440×900 desde el servidor real (puerto 3080). Ver `docs/screenshots/` para PNG a tamaño completo.
-
 ---
 
 ## 🐳 Despliegue
@@ -293,7 +287,7 @@ Mihai Gabriel Laudoiu — mihai@laudoiu.com
 ## 📅 Origen
 
 - **Inicio:** Junio 2026
-- **Servidor:** 192.168.0.250 (home lab)
+- **Servidor:** 192.0.2.10 (home lab)
 - **Estado:** Corriendo en producción (puerto 3080, 50+ contenedores monitorizados)
 
 ---
