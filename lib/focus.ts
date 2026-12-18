@@ -31,7 +31,7 @@ export const rule =
   "Toda tarea debe: shippear artefacto público, facturar, o acercar al empleo. Si no → archivar.";
 
 export const identity = {
-  personal: "laudoiu.com — Mihai Gabriel Laudoiu, portfolio + blog en inglés (empleo)",
+  personal: "example.com — Mihai Gabriel Laudoiu, portfolio + blog en inglés (empleo)",
   company: "kaimancorp.dev — agencia, case studies en español (ingreso puente)",
   pitch: "I make AI agents work every day, not just in the demo.",
 };
@@ -47,9 +47,9 @@ export const weeks: WeekItem[] = [
   {
     week: 2,
     dates: "15–21 jul",
-    artifact: "laudoiu.com viva: portfolio + CV + página del harness",
+    artifact: "example.com viva: portfolio + CV + página del harness",
     status: "in_progress",
-    note: "Portfolio rediseñado (visual mayor: design system, view transitions, detalle de proyectos, gate móvil) y desplegado en mihai.laudoiu.com (8 jul); falta: DNS del apex en dashboard CF + refrescar PDFs del CV",
+    note: "Portfolio rediseñado (visual mayor: design system, view transitions, detalle de proyectos, gate móvil) y desplegado en example.com (8 jul); falta: DNS del apex en dashboard CF + refrescar PDFs del CV",
   },
   {
     week: 3,
@@ -113,7 +113,7 @@ export const tiers: Tier[] = [
     name: "Tier 2 — Escaparate (pulir y congelar)",
     description: "Se pulen una vez, no se retocan más",
     items: [
-      { name: "Portfolio", action: "→ laudoiu.com público", status: "pending" },
+      { name: "Portfolio", action: "→ example.com público", status: "pending" },
       {
         name: "fruteria + PaginaWebKaimanCorp",
         action: "→ case studies en kaimancorp.dev",
